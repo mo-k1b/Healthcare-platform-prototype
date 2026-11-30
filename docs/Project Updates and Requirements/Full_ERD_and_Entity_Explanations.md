@@ -1,5 +1,3 @@
----
-
 ## 1. Purpose and scope
 
 This document consolidates the current logical database design into a Markdown reference. It describes the nine modules, their principal entities, relationships, key attributes and business rules. It is a design document, not a claim that the database has already been implemented.
