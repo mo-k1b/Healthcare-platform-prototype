@@ -1,12 +1,6 @@
 # Healthcare Management Platform for Yemen
 ## Complete Entity–Relationship Design and Entity Explanations
 
-**Project:** Design and Development of a Secure Integrated Healthcare Management Platform: A Prototype for Yemen  
-**Institution:** University of Nyíregyháza  
-**Programme:** BSc Computer Science  
-**Document status:** Database-design draft for academic review  
-**Source baseline:** *Healthcare_Platform_ERD_Design_Update_v1.4* (28 November 2026) and the approved referral decisions recorded subsequently.
-
 ---
 
 ## 1. Purpose and scope
