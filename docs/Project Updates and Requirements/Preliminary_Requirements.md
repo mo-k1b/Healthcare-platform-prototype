@@ -1,12 +1,5 @@
 # Preliminary Requirements Specification
 
-Design and Development of a Secure Integrated Healthcare Management Platform: A Prototype for Yemen
-
-Version 0.1 | 12 October 2026
-
-Mohammed Khaled Mohammed Ba Dhib | Neptun: CM8P6T
-
-
 ## 1. Project overview
 
 This thesis proposes a prototype of an integrated healthcare management system tailored to the context of Yemen. It aims to demonstrate how shared patient registration, role-based access, doctor availability and appointment booking can operate across multiple healthcare facilities.
