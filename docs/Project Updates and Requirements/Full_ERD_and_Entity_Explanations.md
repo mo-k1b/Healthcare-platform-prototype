@@ -1,12 +1,3 @@
-# Healthcare Management Platform for Yemen
-## Complete Entity–Relationship Design and Entity Explanations
-
-**Project:** Design and Development of a Secure Integrated Healthcare Management Platform: A Prototype for Yemen  
-**Institution:** University of Nyíregyháza  
-**Programme:** BSc Computer Science  
-**Document status:** Database-design draft for academic review  
-**Source baseline:** *Healthcare_Platform_ERD_Design_Update_v1.4* (28 November 2026) and the approved referral decisions recorded subsequently.
-
 ---
 
 ## 1. Purpose and scope
@@ -35,6 +26,7 @@ The current model contains **50 entities across nine modules**: 45 entities in t
 - **1:N** — One-to-many relationship.
 - **1:1** — One-to-one relationship.
 - **M:N** — Many-to-many relationship, normally implemented through an associative entity.
+- Unique foreign-key constraints (for example, the one-to-one `USER_ACCOUNT`–`PATIENT_PROFILE` relationship) are explained in the entity rules; Mermaid attribute markers show the foreign-key role separately.
 - `o|` / `||` in Mermaid ER diagrams indicate optional/mandatory one-side cardinality; `o{` / `|{` indicate zero-or-many / one-or-many.
 
 > Attribute lists below reproduce the attributes visible in the current ERD diagrams and design report. Where the source diagram does not show a complete attribute list, the entity explanation is provided without inventing additional columns. Datatypes and final enum values remain to be specified during physical database design.
@@ -76,7 +68,7 @@ erDiagram
     }
     PATIENT_PROFILE {
         int patient_id PK
-        int user_id FK_UQ
+        int user_id FK
         datetime created_at
     }
     NATIONALITY {
@@ -345,7 +337,7 @@ erDiagram
 
     DOCTOR_PROFILE {
         int doctor_id PK
-        int staff_id FK_UQ
+        int staff_id FK
         varchar license_number UK
         text professional_bio
         varchar doctor_status
@@ -566,7 +558,7 @@ erDiagram
         int fee_id PK
         int facility_id FK
         int department_id FK
-        int doctor_id FK_optional
+        int doctor_id FK
         decimal amount
         char currency
         date effective_from
@@ -670,7 +662,7 @@ erDiagram
 
     CONSULTATION {
         int consultation_id PK
-        int appointment_id FK_UQ
+        int appointment_id FK
         int patient_id FK
         int doctor_id FK
         int facility_id FK
@@ -758,7 +750,7 @@ erDiagram
     PATIENT_CONDITION {
         int condition_id PK
         int patient_id FK
-        int diagnosis_id FK_optional
+        int diagnosis_id FK
         varchar condition_name
         varchar condition_status
         date diagnosed_date
