@@ -1,12 +1,3 @@
-Thesis: Design and Development of a Secure Integrated Healthcare Management Platform: A Prototype for Yemen
-
-Name: Mohammed Khaled Mohammed Ba Dhib
-
-Neptun Code: CM8P6T
-
-Update Date: 5 November 2026
-
-
 ### Completion of actor requirements and business rules
 
 Laboratory Staff
